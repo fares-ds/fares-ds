@@ -1,6 +1,7 @@
 # Fares Sayah
 
-I build AI systems that read documents and answer questions from them. I’m especially interested in what happens when the evidence is ambiguous and a person needs to make the call.
+I build AI systems that read documents and answer questions from them.
+I’m especially interested in what happens when the evidence is ambiguous and a person needs to make the call.
 
 ## Selected projects
 
